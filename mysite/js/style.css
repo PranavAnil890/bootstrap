@@ -1,0 +1,24 @@
+.card-img-top
+{
+    height:220px ;
+}
+.card
+{
+    height:50% ;
+
+}
+.card-body{
+    display: flex;
+    flex-direction: column;
+}
+.card-text
+{
+    text-align: justify;
+    
+    
+}
+.button-group{
+    display: flex;
+    justify-content: space-between;
+    
+}
